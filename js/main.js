@@ -19,6 +19,7 @@
     entries.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('visible'); });
   }, { threshold: 0.07 });
   document.querySelectorAll('.fade-in').forEach(function(el){ obs.observe(el); });
+  setTimeout(function(){ document.querySelectorAll('.fade-in:not(.visible)').forEach(function(el){ var r=el.getBoundingClientRect(); if(r.top < window.innerHeight*1.5) el.classList.add('visible'); }); }, 1500);
 
   /* Lightbox */
   var lbPhotos=[], lbIdx=0;
