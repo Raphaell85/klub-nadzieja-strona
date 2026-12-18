@@ -850,3 +850,27 @@ footer {
     width: min(300px, 70%); margin: 2.5rem auto 0;
   }
 }
+
+/* === Przebudowa 2026-12: menu grupowane, pasek mobilny, statystyki === */
+.nav-item { position: relative; }
+.nav-item > a { display: inline-block; padding: .45rem .8rem; font-size: .74rem; font-weight: 600; color: var(--n600); border-radius: var(--r-sm); white-space: nowrap; }
+.nav-item > a:hover, .nav-item > a.active { color: var(--g700); background: var(--g50); }
+.nav-caret { font-size: .6rem; opacity: .7; }
+.nav-sub { display: none; position: absolute; top: 100%; left: 0; min-width: 220px; background: var(--white); border: 1px solid var(--border); border-radius: var(--r-lg); box-shadow: var(--shadow-md); padding: .5rem; z-index: 300; }
+.nav-item:hover .nav-sub, .nav-item:focus-within .nav-sub { display: flex; flex-direction: column; }
+.nav-sub a { padding: .5rem .75rem; font-size: .82rem; }
+.mobile-menu { max-height: calc(100vh - var(--offset)); overflow-y: auto; }
+.mob-group { padding: .8rem .75rem .25rem; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--g700); }
+.mobile-menu a.mob-sub { padding-left: 1.5rem; font-weight: 500; }
+.mobile-bar { display: none; }
+.stats-band { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem; max-width: 1100px; margin: 0 auto; padding: 2rem clamp(1rem,4vw,2.5rem); text-align: center; }
+.stats-band .stat strong { display: block; font-size: 2rem; font-weight: 800; color: var(--g700); letter-spacing: -.02em; }
+.stats-band .stat span { font-size: .8rem; color: var(--n500); }
+@media(max-width:640px) {
+  .stats-band { grid-template-columns: repeat(2,1fr); }
+  body { padding-bottom: 64px; }
+  .mobile-bar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 250; background: var(--g700); box-shadow: 0 -4px 20px rgba(0,0,0,.25); }
+  .mobile-bar a { color: var(--white); text-align: center; padding: .55rem .5rem; font-weight: 700; font-size: .92rem; line-height: 1.25; text-decoration: none; }
+  .mobile-bar a + a { border-left: 1px solid rgba(255,255,255,.35); }
+  .mobile-bar span { font-size: .72rem; font-weight: 500; opacity: .85; }
+}
