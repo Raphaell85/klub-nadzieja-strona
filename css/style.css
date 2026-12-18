@@ -874,3 +874,8 @@ footer {
   .mobile-bar a + a { border-left: 1px solid rgba(255,255,255,.35); }
   .mobile-bar span { font-size: .72rem; font-weight: 500; opacity: .85; }
 }
+
+/* === Mapa dojazdu === */
+.map-embed { border-radius: var(--r-lg); overflow: hidden; border: 2px solid var(--border); width: 100%; }
+.map-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+@media(max-width:640px) { .map-embed { height: 240px !important; } }
