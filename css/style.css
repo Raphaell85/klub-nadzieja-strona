@@ -793,6 +793,9 @@ footer {
 .footer-iban-box .lbl { font-size: .62rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.38); margin-bottom: .4rem; }
 .footer-iban-box .iban { font-family: 'Courier New', monospace; font-size: .88rem; color: var(--white); font-weight: 700; letter-spacing: .04em; }
 .footer-iban-box .note { font-size: .72rem; color: rgba(255,255,255,.38); margin-top: .25rem; }
+.footer-crisis { text-align: center; font-size: .85rem; color: rgba(255,255,255,.75); margin-top: 1.5rem; line-height: 1.9; }
+.footer-crisis a { color: var(--white); font-weight: 700; white-space: nowrap; }
+.footer-crisis a:hover { text-decoration: underline; }
 .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,.08); margin: 1rem 0; }
 .footer-bottom { font-size: .72rem; opacity: .3; text-align: center; }
 
