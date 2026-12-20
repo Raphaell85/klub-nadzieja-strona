@@ -1,5 +1,5 @@
 /* ============================================================
-   KLUB ABSTYNENTA "NADZIEJA" — Design System v3
+   KLUB ABSTYNENTA "NADZIEJA" - Design System v3
    Paleta: Zieleń Nadziei · Ciepłe Złoto · Czysta Biel
    Font: Montserrat
    ============================================================ */
@@ -14,7 +14,7 @@ ul { list-style: none; }
 
 /* === TOKENY KOLORÓW === */
 :root {
-  /* Zieleń — główna paleta */
+  /* Zieleń - główna paleta */
   --g900: #0d2e14;
   --g800: #1a5c28;
   --g700: #1e7a30;   /* primary green */
@@ -26,7 +26,7 @@ ul { list-style: none; }
   --g100: #e4f9e8;
   --g50:  #f2fcf4;
 
-  /* Złoto — akcent */
+  /* Złoto - akcent */
   --gold:      #c9820a;
   --gold-light:#f5c842;
   --gold-bg:   #fdf8e8;
