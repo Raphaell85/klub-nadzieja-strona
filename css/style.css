@@ -882,3 +882,39 @@ footer {
 .map-embed { border-radius: var(--r-lg); overflow: hidden; border: 2px solid var(--border); width: 100%; }
 .map-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
 @media(max-width:640px) { .map-embed { height: 240px !important; } }
+
+/* === Strona główna: jasna hierarchia, zwłaszcza na telefonie === */
+.next-meeting { background: var(--g700); color: var(--white); padding: 1.1rem clamp(1rem,4vw,2.5rem); }
+.next-meeting-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+.next-meeting strong { display: block; font-size: 1.05rem; }
+.next-meeting span { display: block; opacity: .88; font-size: .9rem; margin-top: .25rem; line-height: 1.5; }
+.home-more-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.home-more h2 { font-size: 1.35rem; margin-bottom: .5rem; }
+.home-more p { color: var(--n600); line-height: 1.6; margin-bottom: .8rem; }
+@media(max-width:640px) {
+  .ticker-wrap { display: none; }
+  nav { top: 0; }
+  .hero { padding: calc(var(--nav-h) + 1.4rem) 1.1rem 1.6rem; }
+  .hero h1 { font-size: 1.75rem; line-height: 1.15; }
+  .hero-lead { font-size: .98rem; }
+  .hero-actions { display: grid; grid-template-columns: 1fr; }
+  .hero-actions .btn { justify-content: center; padding: .95rem 1rem; font-size: 1rem; }
+  .hero-trust { gap: .45rem; }
+  .hero-logo { width: min(190px, 55%); margin-top: 1.4rem; }
+  .next-meeting-inner { flex-direction: column; align-items: stretch; }
+  .next-meeting .btn { justify-content: center; }
+  .section { padding: 1.8rem 1.1rem; }
+  .section-header { margin-bottom: 1.2rem; }
+  .section-title { font-size: 1.45rem; }
+  .for-whom-grid { grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .for-whom-card { padding: 1rem .85rem; }
+  .for-whom-icon { margin-bottom: .5rem; }
+  .for-whom-card p { font-size: .8rem; line-height: 1.5; }
+  .hours-grid { gap: .7rem; }
+  .hours-card { box-shadow: none; }
+  .home-news .news-card-thumb { aspect-ratio: 16/8; }
+  .home-news .news-card-excerpt { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .home-more-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .home-more .btn { margin-bottom: .5rem; }
+}
+@media(max-width:380px) { .for-whom-grid { grid-template-columns: 1fr; } }
