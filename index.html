@@ -127,6 +127,20 @@
 <section class="section home-news" style="background:var(--white)">
   <div class="section-header fade-in"><div class="section-label">Aktualno&#347;ci</div><h2 class="section-title">Co u nas s&#322;ycha&#263;</h2></div>
   <div class="news-grid">
+<article class="news-card fade-in" onclick="openModal('zyczenia2026')" role="button" tabindex="0">
+  <div class="news-card-thumb">
+    <img src="/.netlify/images?url=/img/aktualnosci/zyczenia2026_1.webp&w=600" onerror="this.onerror=null;this.src='img/aktualnosci/zyczenia2026_1.webp'" alt="Życzenia świąteczne Klubu Nadzieja" loading="lazy" decoding="async"/>
+    <span class="news-card-category">🎄 Życzenia</span>
+  </div>
+  <div class="news-card-body">
+    <div class="news-card-date">24 grudnia 2026</div>
+    <h3 class="news-card-title">Wesołych Świąt Bożego Narodzenia</h3>
+    <p class="news-card-excerpt">Społeczność Klubu życzy spokojnych świąt, ciepła bliskich osób i nadziei na każdy dzień.</p>
+  </div>
+  <div class="news-card-footer">
+    <span class="news-card-link">Czytaj więcej <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+  </div>
+</article>
 <article class="news-card fade-in" onclick="openModal('wigilia2026')" role="button" tabindex="0">
   <div class="news-card-thumb">
     <img src="/.netlify/images?url=/img/aktualnosci/wigilia2026_1.webp&w=600" onerror="this.onerror=null;this.src='img/aktualnosci/wigilia2026_1.webp'" alt="Wigilia Klubowa" loading="lazy" decoding="async"/>
@@ -189,6 +203,20 @@
   </div>
 </section>
 </main>
+<template id="event-zyczenia2026">
+  <div class="modal-header">
+    <div class="modal-title-group">
+      <div class="modal-date">24 grudnia 2026 &middot; 🎄 Życzenia</div>
+      <h2 class="modal-title">Wesołych Świąt Bożego Narodzenia</h2>
+    </div>
+    <button class="modal-close" onclick="closeModal()">&#10005;</button>
+  </div>
+  <div class="modal-body">
+    <p>Społeczność Stowarzyszenia Klub Abstynenta „Nadzieja” życzy Wesołych Świąt Bożego Narodzenia.</p>
+    <p>Niech ten wyjątkowy czas przyniesie spokój serca, ciepło bliskich osób i nadzieję, która prowadzi przez każdy dzień. Życzymy zdrowia, siły i trzeźwych, świadomych chwil.</p>
+    <div class="modal-gallery"><div class="modal-gal-item" onclick="openLb([{src:'img/aktualnosci/zyczenia2026_1.webp',cap:'Życzenia świąteczne 2026'}],0)"><img src="/.netlify/images?url=/img/aktualnosci/zyczenia2026_1.webp&w=600" onerror="this.onerror=null;this.src='img/aktualnosci/zyczenia2026_1.webp'" alt="Życzenia świąteczne 2026" loading="lazy" decoding="async"/></div></div>
+  </div>
+</template>
 <template id="event-wigilia2026">
   <div class="modal-header">
     <div class="modal-title-group">
